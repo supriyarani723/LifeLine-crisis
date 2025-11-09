@@ -1,0 +1,10 @@
+<svg width="192" height="192" viewBox="0 0 192 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="192" height="192" rx="24" fill="#dc2626"/>
+  <path d="M96 32L120 72H96V32Z" fill="white"/>
+  <path d="M96 32L72 72H96V32Z" fill="white"/>
+  <path d="M72 72L96 112L120 72H72Z" fill="white"/>
+  <path d="M96 112L72 152H96V112Z" fill="white"/>
+  <path d="M96 112L120 152H96V112Z" fill="white"/>
+  <circle cx="96" cy="96" r="8" fill="#dc2626"/>
+  <text x="96" y="140" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold">SOS</text>
+</svg>
